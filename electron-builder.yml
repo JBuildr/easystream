@@ -1,0 +1,46 @@
+appId: com.easystream.app
+productName: EasyStream
+copyright: Copyright © 2026 EasyStream
+
+directories:
+  buildResources: build
+  output: dist
+
+asar: true
+
+files:
+  - out/**/*
+  - build/icon.png
+  - package.json
+  - "!**/*.map"
+
+win:
+  icon: build/icon.ico
+  target:
+    - target: nsis
+      arch:
+        - x64
+  requestedExecutionLevel: requireAdministrator
+
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: EasyStream
+  perMachine: true
+  installerIcon: build/icon.ico
+  uninstallerIcon: build/icon.ico
+  installerHeaderIcon: build/icon.ico
+
+linux:
+  icon: build/icon.png
+  category: AudioVideo
+  synopsis: Intercept console Twitch streams for OBS editing
+  target:
+    - target: AppImage
+      arch:
+        - x64
+    - target: deb
+      arch:
+        - x64
