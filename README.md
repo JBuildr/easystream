@@ -6,7 +6,7 @@
 
 **Turn your console's Twitch broadcast into a full OBS production.**
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-9146FF?style=flat-square)](LICENSE)
+[![License: Noncommercial](https://img.shields.io/badge/License-Noncommercial-9146FF?style=flat-square)](LICENSE)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux-4B1D8F?style=flat-square)](https://github.com)
 [![Electron](https://img.shields.io/badge/Electron-28-1a0933?style=flat-square&logo=electron&logoColor=white)](https://electronjs.org)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-4B1D8F?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
@@ -224,4 +224,10 @@ All other Twitch domains (`api.twitch.tv`, `id.twitch.tv`, `gql.twitch.tv`, `ing
 
 ## License
 
-Released under the [MIT License](LICENSE).
+Released under the [PolyForm Noncommercial License 1.0.0](LICENSE).
+
+Free to use, modify and distribute for any non-commercial purpose (personal
+use, hobby projects, education, research, non-profits). Commercial use —
+including selling the software, bundling it in paid products, or offering
+it as a paid service — is not permitted without a separate commercial
+license from the author.

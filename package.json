@@ -7,7 +7,7 @@
     "name": "JBuildr",
     "email": "john@jbuildr.ch"
   },
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "scripts": {
     "dev": "electron-vite dev",
     "build": "electron-vite build",
