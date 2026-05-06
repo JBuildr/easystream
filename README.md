@@ -21,14 +21,16 @@ PlayStation and Xbox ship with native Twitch broadcasting, but you get zero cont
 
 It does this without any console modification, capture card, or account manipulation. A local DNS server redirects the Twitch ingest hostname to your PC, and a local RTMP server accepts the console's stream for OBS to consume.
 
+<h2 style="color:red">***Tested only on the PS5***</h2>
+
 <br/>
 
 ## How it works
 
 ```
   ┌──────────┐      DNS query      ┌───────────────┐
-  │  PS5 /   │ ──────────────────► │  EasyStream   │
-  │  Xbox    │    RTMP broadcast   │   DNS + RTMP  │
+  │  PS5     │ ──────────────────► │  EasyStream   │
+  │          │    RTMP broadcast   │   DNS + RTMP  │
   └──────────┘ ──────────────────► │   on your PC  │
                                    └───────┬───────┘
                                            │
